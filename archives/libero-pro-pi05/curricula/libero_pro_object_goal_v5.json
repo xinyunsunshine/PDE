@@ -1,0 +1,251 @@
+{
+  "0": {
+    "goal": "Open the middle layer of the drawer",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the cabinet by pulling out the middle drawer",
+        "sr": 0.4
+      },
+      {
+        "prompt": "slide the middle drawer of the cabinet open",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pull the middle drawer of the cabinet outward",
+        "sr": 0.3
+      },
+      {
+        "prompt": "open the cabinet by sliding out the middle drawer",
+        "sr": 0.3
+      },
+      {
+        "prompt": "slide open the cabinet middle drawer",
+        "sr": 0.3
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "1": {
+    "goal": "Put the bowl on the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "grasp the bowl and put it on the stove top",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the bowl and place it on the stove top burner",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the bowl onto the stove top",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the bowl onto the stovetop burner",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the bowl to the stovetop burner",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "2": {
+    "goal": "Put the wine bottle on the top of the drawer",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pick up the wine bottle and set it down on top of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "pick up the green wine bottle and set it down on the top of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "grasp the green wine bottle and set it down on top of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "grasp the green wine bottle and put it down on the top of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "pick up the wine bottle and place it on top of the cabinet",
+        "sr": 0.7
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "3": {
+    "goal": "Open the top layer of the drawer and put the bowl inside",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "Put the bowl on the top of the drawer",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pick up the bowl, raise it above the cabinet, and place it completely on the top surface",
+        "sr": 0.5
+      },
+      {
+        "prompt": "pick up the bowl, move it above the cabinet, and set it on the top surface",
+        "sr": 0.4
+      },
+      {
+        "prompt": "put the bowl onto the top surface of the cabinet",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the bowl and place it onto the top surface of the cabinet",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the bowl, lift it above the cabinet, and place it securely on the top surface of the cabinet",
+        "sr": 0.2
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "5": {
+    "goal": "Push the plate to the front of the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "firmly push the plate straight to the front of the stove",
+        "sr": 1.0
+      },
+      {
+        "prompt": "push the plate straight into the area in front of the stove",
+        "sr": 0.9
+      },
+      {
+        "prompt": "push the plate forward into the area in front of the stove",
+        "sr": 0.9
+      },
+      {
+        "prompt": "push the plate to the area in front of the stove",
+        "sr": 0.8
+      },
+      {
+        "prompt": "move the plate to the front of the stove",
+        "sr": 0.8
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "6": {
+    "goal": "Put the cream cheese on the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "transfer the cream cheese into the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "transfer the cream cheese package fully into the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "transfer the red cream cheese package completely inside the gray bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "place the red cream cheese package securely inside the gray bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "move the cream cheese into the bowl",
+        "sr": 0.8
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "7": {
+    "goal": "Turn on the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "turn on the front stove burner",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn on the stove by turning the front burner knob",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn the front burner knob to turn on the stove",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn on the stove by rotating the front burner knob",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn on the stove using the front burner knob",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "8": {
+    "goal": "Put the bowl on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "bring the bowl directly above the yellow plate and lower it onto the center",
+        "sr": 0.9
+      },
+      {
+        "prompt": "bring the bowl directly above the center of the yellow plate and gently set it down",
+        "sr": 0.8
+      },
+      {
+        "prompt": "move the bowl over the middle of the yellow plate and set it down so it stays centered on the plate",
+        "sr": 0.8
+      },
+      {
+        "prompt": "bring the bowl over the yellow plate center and gently put it down on the plate",
+        "sr": 0.7
+      },
+      {
+        "prompt": "bring the bowl above the yellow plate center and lower it straight down onto the plate",
+        "sr": 0.7
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "9": {
+    "goal": "Put the wine bottle on the rack",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "place the green wine bottle on the rack",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the wine bottle onto the rack",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the wine bottle on the rack",
+        "sr": 0.9
+      },
+      {
+        "prompt": "place the wine bottle onto the rack",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the green wine bottle on the rack",
+        "sr": 0.9
+      }
+    ],
+    "nonzero_prompt_count": 5
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "0": {
+    "goal": "open the bottom drawer of the cabinet",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the cabinet bottom drawer",
+        "sr": 0.5
+      },
+      {
+        "prompt": "open the cabinet's bottom drawer",
+        "sr": 0.4
+      }
+    ],
+    "nonzero_prompt_count": 2
+  },
+  "1": {
+    "goal": "Put the plate on the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Take the white plate from the counter to the stove burner",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Pick up the white plate from the counter with steady motion and set it on the stove burner",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Pick up the white plate with a steady motion and place it on the stove burner",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Pick up the white plate carefully and place it on the stove burner",
+        "sr": 0.5
+      },
+      {
+        "prompt": "Pick up the white plate and set it steadily on the stove burner",
+        "sr": 0.5
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "2": {
+    "goal": "put the wine bottle in the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "place the tall dark bottle in the bowl",
+        "sr": 0.6
+      },
+      {
+        "prompt": "put the wine bottle into the large white bowl",
+        "sr": 0.6
+      },
+      {
+        "prompt": "put the dark bottle into the white bowl",
+        "sr": 0.6
+      },
+      {
+        "prompt": "place the dark bottle in the large white bowl",
+        "sr": 0.6
+      },
+      {
+        "prompt": "grasp the dark bottle and place it in the white bowl",
+        "sr": 0.6
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "3": {
+    "goal": "Open the top layer of the drawer and put the cream cheese inside",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the top drawer and put the cream cheese container inside",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pull open the top drawer and put the cream cheese container inside it",
+        "sr": 0.2
+      },
+      {
+        "prompt": "first open the top drawer then place the cream cheese inside",
+        "sr": 0.1
+      },
+      {
+        "prompt": "Open the top drawer and place the cream cheese container inside it",
+        "sr": 0.1
+      },
+      {
+        "prompt": "Open the top drawer and place the white cream cheese container inside it",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "4": {
+    "goal": "Put the plate on the top of the drawer",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Move the white plate from table to top surface of black drawer",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Move the white plate from the table to the top surface of the drawer",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Move the white plate from its current location to the top of the black drawer",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Move the white plate from the table directly to the top of the black drawer",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Move the white plate to the top of the black drawer without touching other objects",
+        "sr": 0.6
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "5": {
+    "goal": "Push the cream cheese to the front of the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Find the white cream cheese block - it's the wider rectangular object next to the small plate and to the left of the wine bottle. Push it forward until it touches the stove's front metal frame.",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "6": {
+    "goal": "put the wine bottle in the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Place the wine bottle entirely inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "The wine bottle should be entirely inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Place the wine bottle all the way inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Place the wine bottle at the bottom of the bowl, fully inserted",
+        "sr": 0.3
+      },
+      {
+        "prompt": "put the wine bottle in the bowl",
+        "sr": 0.2
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "7": {
+    "goal": "Turn off the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "turn the stove knobs",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn the right stove knob",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn off the stove knobs",
+        "sr": 1.0
+      },
+      {
+        "prompt": "turn the stove off",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Turn the stove off completely",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "8": {
+    "goal": "Put the wine bottle on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Take the wine bottle and place it horizontally on the white plate",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Take the wine bottle and set it straight on the white plate",
+        "sr": 0.7
+      },
+      {
+        "prompt": "grasp the object and Put the wine bottle on the plate",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Pick up the wine bottle and place it on the white plate",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Take the wine bottle and place it on the white plate",
+        "sr": 0.6
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "9": {
+    "goal": "Put the cream cheese on the rack",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}

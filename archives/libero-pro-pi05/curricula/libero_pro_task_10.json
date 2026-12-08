@@ -1,0 +1,140 @@
+{
+  "0": {
+    "goal": "turn on the stove and put the pan on it",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "1": {
+    "goal": "put the bottle in the bottom drawer of the cabinet and close it",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "2": {
+    "goal": "put the white mug in the microwave and close it",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "put the left moka pot on the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "put both the ketchup and the cream cheese box in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "put the ketchup and the cream cheese box in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "place both the ketchup bottle and the cream cheese box in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "first put the ketchup in the basket and then put the cream cheese box in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the ketchup bottle into the basket, then put the cream cheese container into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the ketchup bottle into the basket first, then put the cream cheese box into the same basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "move the ketchup bottle into the basket, then move the cream cheese box into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the ketchup bottle in the white basket first, then put the cream cheese box in the white basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the cream cheese box and the ketchup bottle into the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "move the ketchup bottle into the basket and then move the cream cheese package into the same basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "put both items in the basket in order: ketchup bottle first, cream cheese box second",
+        "sr": 0.1
+      },
+      {
+        "prompt": "first place the ketchup bottle in the white basket; next place the cream cheese box in that white basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "place the ketchup bottle into the basket, then place the cream cheese package into the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "put the ketchup bottle into the basket first, then put the small cream cheese box next to it in the basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 13
+  },
+  "5": {
+    "goal": "put both the cream cheese and the tomato sauce in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "6": {
+    "goal": "put both the alphabet soup and the butter in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "7": {
+    "goal": "put the yellow and white mug on the left plate and put the white mug on the right plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "first place the yellow and white mug into the left plate, then place the white mug into the right plate",
+        "sr": 0.3
+      },
+      {
+        "prompt": "first put the yellow and white mug on the left plate, then put the white mug on the right plate",
+        "sr": 0.2
+      },
+      {
+        "prompt": "first place the yellow and white mug onto the left plate, then place the white mug onto the right plate",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the yellow and white mug onto the left plate, then put the white mug onto the right plate",
+        "sr": 0.1
+      },
+      {
+        "prompt": "first place the yellow and white mug onto the left plate, then place the white mug onto the right plate carefully",
+        "sr": 0.1
+      },
+      {
+        "prompt": "place the yellow and white mug onto the left plate and after that place the white mug onto the right plate",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 6
+  },
+  "8": {
+    "goal": "put the red mug on the plate and put the chocolate pudding to the right of the plate",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "9": {
+    "goal": "pick up the cup and place it in the back compartment of the caddy",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}

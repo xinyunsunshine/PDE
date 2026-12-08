@@ -1,0 +1,251 @@
+{
+  "0": {
+    "goal": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "carefully Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "slowly and precisely Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Pick up the black bowl situated between the white plate and ramekin, then place it directly on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Grasp the black bowl that's between the plate and ramekin and set it on the plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "1": {
+    "goal": "Pick the akita black bowl next to the ramekin and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "put the black bowl next to the ramekin on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the bowl next to the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the black bowl beside the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the black bowl next to the ramekin and place it onto the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the bowl next to the ramekin and put it on the plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "2": {
+    "goal": "Pick the akita black bowl from table center and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "put the black bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the black bowl from the table and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grab the black bowl in the center of the table and put it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the black bowl from the middle of the table and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the black bowl from the table onto the white plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "3": {
+    "goal": "Pick the akita black bowl on the cookies box and place it on the plate",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Open cabinet, get black bowl, place on plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Open the wooden cabinet, take the black bowl from top layer, set on plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Take the black bowl from cabinet top layer after opening door and set on plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the black bowl from cabinet on the plate",
+        "sr": 0.9
+      },
+      {
+        "prompt": "Retrieve the black bowl from cabinet top layer and place it on the plate",
+        "sr": 0.8
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "5": {
+    "goal": "Pick the akita black bowl on the ramekin and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "carefully Pick the akita black bowl on the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move to the target and Pick the akita black bowl on the ramekin and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Carefully move to the black bowl on the ramekin, grasp it securely, and place it on the center of the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Identify the black bowl on the ramekin, pick it up with a careful grasp, and position it precisely on the white plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Identify the black bowl on the ramekin, pick it up with a secure grip, transfer it to the plate, and set it down gently at the exact center",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "6": {
+    "goal": "Pick the akita black bowl next to the cookies box and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Grasp the black bowl next to the cookies box and place it precisely in the center",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Pick up the black bowl next to the cookies box and set it precisely in the center of the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Pick up the akita black bowl next to the cookies box and set it precisely in the center of the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Grasp the akita black bowl next to the cookies box and position it exactly at the center of the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the black bowl beside the cookie box",
+        "sr": 0.9
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "7": {
+    "goal": "Pick the akita black bowl on the stove and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick the akita black bowl on the stove and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "carefully Pick the akita black bowl on the stove and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "slowly and precisely Pick the akita black bowl on the stove and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the object and Pick the akita black bowl on the stove and place it on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move to the target and Pick the akita black bowl on the stove and place it on the plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "8": {
+    "goal": "Pick the akita black bowl next to the plate and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "put the black bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the black bowl beside the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "place the black bowl on the white plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the black bowl to the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Place the black bowl from beside the plate onto the plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "9": {
+    "goal": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "First lift the akita bowl from the wooden cabinet, then place it precisely on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Lift the akita bowl from the wooden cabinet and place it precisely on the plate",
+        "sr": 0.8
+      },
+      {
+        "prompt": "First grasp the akita black bowl from the wooden cabinet, then set it gently on the plate",
+        "sr": 0.8
+      },
+      {
+        "prompt": "First take the black bowl from the cabinet, then set it gently on the plate",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Pick up the akita black bowl from the wooden cabinet, then place it precisely on the plate",
+        "sr": 0.8
+      }
+    ],
+    "nonzero_prompt_count": 5
+  }
+}

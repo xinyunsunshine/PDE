@@ -20,11 +20,17 @@ yet established numerical agreement with the paper.
 
 ## Required experiment inputs
 
-The paper-result inputs still need to be supplied: the exact weak pi0.5 weights
-and normalization assets with an immutable revision/checksum; the generated
-per-task prompt-pool JSON files; the LIBERO-PRO package/assets revision and
-perturbation task list; and each run's seeds, horizon, environment count,
-placement, evaluation schedule and total interaction budget.
+The starting policy is [RLinf-Pi05-LIBERO-SFT](https://huggingface.co/RLinf/RLinf-Pi05-LIBERO-SFT).
+The [experiment archive](../archives/libero-pro-pi05/) provides the research
+runner's frozen curricula and configs for all 12 LIBERO-PRO groups, including
+baseline configs and alternative PDE variants. The [index](../archives/libero-pro-pi05/index.json)
+records each config-to-pool association. These multi-task curricula use the
+research runner's schema. The public runner expects one versioned file per task.
+
+To match a paper curve, confirm the original run and launch overrides, checkpoint
+revision, LIBERO-PRO package and asset revision, evaluation schedule, and total
+interaction budget against the experiment logs. End-to-end numerical agreement
+remains unverified.
 
 The defaults in `pde/configs/libero.yaml` encode Table 3's learning rate
 5e-6, batch size 2048, PPO clipping 0.2, GAE 0.95, discount 0.99, four update

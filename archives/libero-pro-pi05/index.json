@@ -1,0 +1,96 @@
+{
+  "libero_10/object": {
+    "baseline": "libero_10_ppo_openpi_pi05_object.yaml",
+    "variants": {
+      "libero_pro_object_10_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_object_10_v5.json",
+      "libero_pro_object_10_v5_ema_ppo_openpi_pi05_2nodes_480.yaml": "curricula/libero_pro_object_10_v5.json"
+    }
+  },
+  "libero_10/swap": {
+    "baseline": "libero_10_ppo_openpi_pi05_swap.yaml",
+    "variants": {
+      "libero_pro_swap_10_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_10.json",
+      "libero_pro_swap_10_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_10_v5.json",
+      "libero_pro_swap_10_v5_ema_ppo_openpi_pi05_2nodes_480.yaml": "curricula/libero_pro_swap_10_v5.json"
+    }
+  },
+  "libero_10/task": {
+    "baseline": "libero_10_ppo_openpi_pi05_task.yaml",
+    "variants": {
+      "libero_pro_task_10_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_10.json",
+      "libero_pro_task_10_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_10_v5.json",
+      "libero_pro_task_10_v6_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_10_v6.json"
+    }
+  },
+  "libero_goal/object": {
+    "baseline": "libero_goal_ppo_openpi_pi05_object.yaml",
+    "variants": {
+      "libero_pro_object_goal_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_object_goal_v5.json"
+    }
+  },
+  "libero_goal/swap": {
+    "baseline": "libero_goal_ppo_openpi_pi05_swap.yaml",
+    "variants": {
+      "libero_pro_swap_goal_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_goal.json",
+      "libero_pro_swap_goal_task3_single_ema_ppo_openpi_pi05.yaml": "curricula/libero_pro_swap_goal_task3_single.json",
+      "libero_pro_swap_goal_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_goal_v5.json",
+      "libero_pro_swap_goal_v5_kl01_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_goal_v5.json",
+      "libero_pro_swap_goal_v5_mixed_v2_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_goal_v5.json"
+    }
+  },
+  "libero_goal/task": {
+    "baseline": "libero_goal_ppo_openpi_pi05_task.yaml",
+    "variants": {
+      "libero_pro_task_goal_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_goal.json",
+      "libero_pro_task_goal_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_goal_v5.json",
+      "libero_pro_task_goal_v5_orig15_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_goal_v5.json",
+      "libero_pro_task_goal_v5b_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_goal_v5b.json"
+    }
+  },
+  "libero_object/object": {
+    "baseline": "libero_object_ppo_openpi_pi05_object.yaml",
+    "variants": {
+      "libero_pro_object_object_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_object_object_v5.json"
+    }
+  },
+  "libero_object/swap": {
+    "baseline": "libero_object_ppo_openpi_pi05_swap.yaml",
+    "variants": {
+      "libero_pro_swap_object_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_object_v5.json"
+    }
+  },
+  "libero_object/task": {
+    "baseline": "libero_object_ppo_openpi_pi05_task.yaml",
+    "variants": {
+      "libero_pro_task_object_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4.json",
+      "libero_pro_task_object_v4_all_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_all.json",
+      "libero_pro_task_object_v4_all_orig15_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_all.json",
+      "libero_pro_task_object_v4_curated_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_curated.json",
+      "libero_pro_task_object_v4_curated_nopad_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_curated_nopad.json",
+      "libero_pro_task_object_v4_fixed_orig15_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_fixed.json",
+      "libero_pro_task_object_v4_fixed_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4_fixed.json",
+      "libero_pro_task_object_v4_orig15_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4.json",
+      "libero_pro_task_object_v4_reweight_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_object_v4.json"
+    }
+  },
+  "libero_spatial/object": {
+    "baseline": "libero_spatial_ppo_openpi_pi05_object.yaml",
+    "variants": {
+      "libero_pro_object_spatial_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_object_spatial_v5.json"
+    }
+  },
+  "libero_spatial/swap": {
+    "baseline": "libero_spatial_ppo_openpi_pi05_swap.yaml",
+    "variants": {
+      "libero_pro_swap_spatial_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_swap_spatial_v5.json"
+    }
+  },
+  "libero_spatial/task": {
+    "baseline": "libero_spatial_ppo_openpi_pi05_task.yaml",
+    "variants": {
+      "libero_pro_task_spatial_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_spatial.json",
+      "libero_pro_task_spatial_v5_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_spatial_v5.json",
+      "libero_pro_task_spatial_v5_kl01_ema_ppo_openpi_pi05_2nodes.yaml": "curricula/libero_pro_task_spatial_v5.json"
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "0": {
+    "goal": "open the bottom drawer of the cabinet",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the lower drawer of the cabinet",
+        "sr": 1.0
+      },
+      {
+        "prompt": "slide open the bottom drawer of the cabinet",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pull open the bottom drawer of the cabinet",
+        "sr": 0.9
+      },
+      {
+        "prompt": "open the lowest drawer of the cabinet",
+        "sr": 0.9
+      },
+      {
+        "prompt": "open the lower-most drawer of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "open the lowest drawer on the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "open the bottom-most drawer of the cabinet",
+        "sr": 0.7
+      },
+      {
+        "prompt": "pull open the lowest drawer of the cabinet",
+        "sr": 0.7
+      },
+      {
+        "prompt": "slide open the lowest drawer of the cabinet",
+        "sr": 0.7
+      },
+      {
+        "prompt": "pull out the lower drawer of the cabinet",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pull open the lower-most drawer of the cabinet",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 11
+  },
+  "1": {
+    "goal": "Open the top layer of the drawer and put the cream cheese inside",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "2": {
+    "goal": "Push the cream cheese to the front of the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "Put the wine bottle on the plate",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "Put the plate on the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "5": {
+    "goal": "Put the plate on the top of the drawer",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "6": {
+    "goal": "put the wine bottle in the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "reach for the wine bottle, grasp it, and set it into the bowl",
+        "sr": 0.8
+      },
+      {
+        "prompt": "lift the wine bottle from the table and lower it into the bowl",
+        "sr": 0.7
+      },
+      {
+        "prompt": "reach for the wine bottle, lift it straight up, position it above the center of the bowl, and place it into the bowl",
+        "sr": 0.7
+      },
+      {
+        "prompt": "lift the wine bottle straight up, move it over the bowl, and place it into the bowl",
+        "sr": 0.5
+      },
+      {
+        "prompt": "grasp the wine bottle and place it into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the wine bottle and carefully place it into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "take the wine bottle, hold it above the center of the bowl, and set it down into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the wine bottle from the table, carry it directly above the bowl, and set it inside the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "take the wine bottle and place it gently in the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "reach for the wine bottle, firmly grasp it, and lower it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the wine bottle from the table and set it down inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "securely grasp the wine bottle and place it down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "reach for the wine bottle, lift it from the table, and set it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the wine bottle, move it directly over the bowl, and lower it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the wine bottle from the table, carry it above the bowl, and place it inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "take the wine bottle, move it directly over the center of the bowl, and lower it straight down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "lift the wine bottle from the table, hold it centered over the bowl, and place it down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the wine bottle from the table and place it in the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle and place it inside the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle from the table, move it over the center of the bowl, and lower it into the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle, hold onto it, and lower it into the bowl",
+        "sr": 0.1
+      },
+      {
+        "prompt": "lift the wine bottle straight up from the table and gently lower it into the bowl",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 22
+  },
+  "7": {
+    "goal": "Put the cream cheese on the rack",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "8": {
+    "goal": "put the wine bottle in the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "reach for the wine bottle, grasp it, and set it into the bowl",
+        "sr": 0.8
+      },
+      {
+        "prompt": "lift the wine bottle from the table and lower it into the bowl",
+        "sr": 0.7
+      },
+      {
+        "prompt": "reach for the wine bottle, lift it straight up, position it above the center of the bowl, and place it into the bowl",
+        "sr": 0.7
+      },
+      {
+        "prompt": "lift the wine bottle straight up, move it over the bowl, and place it into the bowl",
+        "sr": 0.5
+      },
+      {
+        "prompt": "grasp the wine bottle and place it into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the wine bottle and carefully place it into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "take the wine bottle, hold it above the center of the bowl, and set it down into the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the wine bottle from the table, carry it directly above the bowl, and set it inside the bowl",
+        "sr": 0.4
+      },
+      {
+        "prompt": "take the wine bottle and place it gently in the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "reach for the wine bottle, firmly grasp it, and lower it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the wine bottle from the table and set it down inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "securely grasp the wine bottle and place it down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "reach for the wine bottle, lift it from the table, and set it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the wine bottle, move it directly over the bowl, and lower it into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the wine bottle from the table, carry it above the bowl, and place it inside the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "take the wine bottle, move it directly over the center of the bowl, and lower it straight down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "lift the wine bottle from the table, hold it centered over the bowl, and place it down into the bowl",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the wine bottle from the table and place it in the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle and place it inside the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle from the table, move it over the center of the bowl, and lower it into the bowl",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the wine bottle, hold onto it, and lower it into the bowl",
+        "sr": 0.1
+      },
+      {
+        "prompt": "lift the wine bottle straight up from the table and gently lower it into the bowl",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 22
+  },
+  "9": {
+    "goal": "Turn off the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}

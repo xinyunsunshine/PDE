@@ -11,6 +11,10 @@ The method lives in `pde/`: `PDEActor` is our PPO actor, inheriting RLinf's
 `EmbodiedFSDPActor`. The unmodified `RLinf/` submodule supplies distributed
 execution, policy loading, simulation, PPO and optimization.
 
+## Archived LIBERO-PRO prompt pools and configs
+
+The [experiment archive](archives/libero-pro-pi05/) contains frozen prompt pools, PDE training configs, and PPO baseline configs across all 12 π0.5 LIBERO-PRO suite and perturbation groups. The [index](archives/libero-pro-pi05/index.json) maps each PDE variant to its pool.
+
 ## Interactive microwave demo
 
 The [Jupyter walkthrough](notebooks/microwave_prompt_demo.ipynb) introduces PDE

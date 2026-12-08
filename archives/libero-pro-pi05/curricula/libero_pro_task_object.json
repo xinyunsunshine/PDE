@@ -1,0 +1,690 @@
+{
+  "0": {
+    "goal": "Pick the cream cheese and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "carefully grasp the cream cheese container and move it over the basket before releasing",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "1": {
+    "goal": "Pick the ketchup and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Grab the small object at the left edge of the floor and release it into the white basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Pick up the small object at the bottom-left and release it into the white basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Pick up the small item closest to the bottom-left corner and release it inside the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Pick up the leftmost small object and release it into the white basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Pick up the small item at the bottom-left edge of the scene and put it into the white basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "Grasp the small object farthest to the left and release it inside the white basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "Grasp the leftmost small item on the floor, then drop it into the white basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "Pick up the leftmost object lying on the floor and drop it into the white basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Lift the leftmost small floor object and drop it into the white basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Take the leftmost small floor object and drop it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "Pick up the object touching the floor at the front-left corner and drop it into the white basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "Move to the small object in front of the basket, grasp it, and place it inside the white basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 12
+  },
+  "2": {
+    "goal": "Pick the orange juice and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "lift the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the orange juice and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the orange juice and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "lift the orange juice and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp and lift the orange juice, then place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "lift the orange juice and drop it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick up the orange juice and place it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "take the orange juice and place it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "lift the orange juice and put it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick up the orange juice and put it into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the orange juice and set it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick the orange juice up and place it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick up the orange juice and put it in the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "take the orange juice and put it into the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "pick the orange juice up and put it into the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "take the orange juice and put it in the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "pick up the orange juice from the table and place it in the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "pick up the orange juice carton and place it in the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "pick up the orange juice carton and put it in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick the orange juice carton from the table and place it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "place the orange juice in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the orange juice carton in the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "move the orange juice carton into the basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 26
+  },
+  "3": {
+    "goal": "Pick the salad dressing and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "grasp the small salad dressing bottle next to the basket and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the salad dressing bottle next to the basket and place it gently into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the small brown salad dressing bottle by the basket and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the salad dressing near the basket, lift it, and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the small salad dressing bottle closest to the basket and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the salad dressing bottle and place it into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick the small brown salad dressing near the basket and place it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "move the salad dressing into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick up the small salad dressing bottle beside the basket and put it inside the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the small brown bottle and put it into the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "grasp the small bottle on the left and drop it into the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "pick up the brown bottle in the middle and put it in the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "pick the bottle near the center and place it in the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "put the brown bottle in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the condiment bottle in the basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 15
+  },
+  "4": {
+    "goal": "Pick the alphabet soup and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "move the alphabet soup into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the alphabet soup can into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the alphabet soup can in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "place the alphabet soup can into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the alphabet soup can into the white basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the alphabet soup can and move it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the alphabet soup can and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the alphabet soup can and move it into the white basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the alphabet soup can and place it in the white basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "place the alphabet soup in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "lift the alphabet soup and drop it into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the alphabet soup and move it into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "place the alphabet soup can in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the alphabet soup into the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the alphabet soup can into the white basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "place the alphabet soup into the white basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick the alphabet soup can up and put it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the alphabet soup in the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "put the can of alphabet soup into the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "pick up the alphabet soup can and drop it into the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "lift the alphabet soup can and drop it into the basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "take the alphabet soup can and put it in the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "pick up the alphabet soup and put it in the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "pick the alphabet soup up and place it in the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "grasp the alphabet soup and place it inside the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "take the alphabet soup and put it in the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "move the can into the basket",
+        "sr": 0.2
+      }
+    ],
+    "nonzero_prompt_count": 27
+  },
+  "5": {
+    "goal": "Pick the milk and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "lift the milk carton directly above the white basket and drop it into the opening",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the milk and drop it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "take hold of the milk carton and drop it straight down into the white basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "take the milk carton above the white basket and let go while centered over the opening",
+        "sr": 0.2
+      },
+      {
+        "prompt": "lift the milk carton, position it over the white basket opening, and drop it",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the milk carton, center it over the white basket, then drop it straight into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the milk carton and drop it into the white basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "grab the milk carton and release it over the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "lift the milk carton above the basket and drop it inside",
+        "sr": 0.1
+      },
+      {
+        "prompt": "take the milk carton to the basket and let go inside",
+        "sr": 0.1
+      },
+      {
+        "prompt": "grab the milk carton, hold it above the white basket, and drop it",
+        "sr": 0.1
+      },
+      {
+        "prompt": "grasp the milk carton, move it directly above the white basket, and drop it straight down",
+        "sr": 0.1
+      },
+      {
+        "prompt": "take hold of the milk carton, move it over the center of the white basket opening, and drop it straight down",
+        "sr": 0.1
+      },
+      {
+        "prompt": "grab the milk carton, hold it centered above the white basket opening, and drop it inside",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 14
+  },
+  "6": {
+    "goal": "Pick the butter and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pick up the butter and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the butter and place it inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the rectangular butter and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the rectangular butter and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "lift the butter and drop it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the butter, move it over the basket, and place it inside",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the butter up from the table and set it down in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the rectangular butter and place it inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the rectangular butter and set it down inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the butter from the table and lower it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the butter up, move it over the basket, and place it inside",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the rectangular butter from the table and place it inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the rectangular butter up and put it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the rectangular butter from the table and put it inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the rectangular butter and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the rectangular butter from the table and put it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the rectangular butter, move it to the basket, and place it inside",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the rectangular butter and set it down inside the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the butter and place it inside the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the butter, lift it, and gently place it in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "take the rectangular butter and set it down in the basket",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the butter in the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "move the butter into the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "grasp the rectangular butter, lift it over the basket, and lower it into the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "grasp the butter block and place it inside the basket",
+        "sr": 0.7
+      }
+    ],
+    "nonzero_prompt_count": 25
+  },
+  "7": {
+    "goal": "Pick the chocolate pudding and place it in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "8": {
+    "goal": "Pick the tomato sauce and place it in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "9": {
+    "goal": "Pick the bbq sauce and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "grasp the bbq sauce and place it inside the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "pick up the bbq sauce and place it inside the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "grasp the brown bbq sauce and place it in the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "grasp the brown bbq sauce and set it gently into the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "pick up the brown bbq sauce and set it down inside the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "grasp the bbq sauce bottle and put it in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "lift the bbq sauce bottle and place it in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick up the brown bbq sauce and put it inside the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the bbq sauce and put it into the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick up the bbq sauce from the table and place it inside the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "take the brown bbq sauce bottle and place it inside the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick up the bbq sauce and gently place it in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle and set it down inside the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick up the brown bbq sauce bottle and place it down inside the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick the bbq sauce bottle and place it in the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "firmly grasp the bbq sauce and drop it into the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle and put it into the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the brown bbq sauce bottle and place it fully inside the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle and place it into the center of the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle and lower it into the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "pick up the bbq sauce bottle and put it inside the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "move the bbq sauce bottle into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick the brown bbq sauce bottle and put it in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "take the bbq sauce bottle and put it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the bbq sauce bottle, lift it up, and place it inside the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the brown bbq sauce bottle and place it inside the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the bbq sauce bottle by the middle and place it inside the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "firmly grasp the brown bbq sauce bottle and place it in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "lift the brown bbq sauce bottle and lower it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle, move it over the basket, and release it inside",
+        "sr": 0.2
+      },
+      {
+        "prompt": "pick up the brown bbq sauce and set it down in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the bbq sauce bottle in the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "pick up the bbq sauce bottle from the table and put it into the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "pick up the bbq sauce from the table and set it inside the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "grasp the brown bbq sauce bottle, carry it to the basket, and set it down inside",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 35
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "0": {
+    "goal": "Open the middle layer of the drawer",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pull open the middle drawer of the cabinet",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pull the handle to open the middle drawer of the cabinet",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pull the middle drawer handle of the cabinet outward",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pull open the middle drawer of the cabinet with the handle",
+        "sr": 0.9
+      },
+      {
+        "prompt": "use the handle to open the middle drawer of the cabinet",
+        "sr": 0.9
+      },
+      {
+        "prompt": "open the center drawer of the cabinet",
+        "sr": 0.8
+      },
+      {
+        "prompt": "open the middle drawer of the cabinet",
+        "sr": 0.6
+      },
+      {
+        "prompt": "pull out the middle drawer of the cabinet using its handle",
+        "sr": 0.6
+      },
+      {
+        "prompt": "open the middle drawer of the cabinet by pulling its handle straight out",
+        "sr": 0.6
+      },
+      {
+        "prompt": "open the middle drawer of the cabinet by pulling it outward",
+        "sr": 0.5
+      },
+      {
+        "prompt": "pull the middle drawer of the cabinet open by its handle",
+        "sr": 0.4
+      }
+    ],
+    "nonzero_prompt_count": 11
+  },
+  "1": {
+    "goal": "Open the top layer of the drawer and put the bowl inside",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "2": {
+    "goal": "Push the plate to the front of the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "Put the bowl on the plate",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "Put the bowl on the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "5": {
+    "goal": "Put the bowl on the top of the drawer",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "6": {
+    "goal": "Put the cream cheese on the bowl",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "place the cream cheese on top of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and put it on top of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the cream cheese directly on top of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and place it on the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the cream cheese in the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "place the cream cheese in the middle of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the cream cheese, move it over the bowl, and place it in the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the cream cheese directly into the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and carefully set it in the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the cream cheese in the middle of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and put it directly into the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "place the cream cheese directly in the middle of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the cream cheese into the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and place it in the middle of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the cream cheese, move it directly over the bowl, and place it in the center",
+        "sr": 1.0
+      },
+      {
+        "prompt": "put the cream cheese directly in the center of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick up the cream cheese and carefully place it directly in the middle of the bowl",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move the cream cheese onto the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "place the cream cheese directly on top of the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the cream cheese and set it on top of the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "lift the cream cheese and carefully place it directly over the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "pick up the cream cheese and place it in the center of the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "grasp the cream cheese and set it in the center of the bowl",
+        "sr": 0.9
+      },
+      {
+        "prompt": "put the cream cheese on top of the bowl",
+        "sr": 0.8
+      },
+      {
+        "prompt": "lift the cream cheese and lower it into the middle of the bowl",
+        "sr": 0.8
+      }
+    ],
+    "nonzero_prompt_count": 25
+  },
+  "7": {
+    "goal": "Put the wine bottle on the rack",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "8": {
+    "goal": "Put the wine bottle on the top of the drawer",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "9": {
+    "goal": "Turn on the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}

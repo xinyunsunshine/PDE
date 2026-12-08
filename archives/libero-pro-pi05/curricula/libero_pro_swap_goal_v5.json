@@ -1,0 +1,176 @@
+{
+  "0": {
+    "goal": "Open the middle layer of the drawer",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "1": {
+    "goal": "Put the bowl on the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Lift the bowl and place it on the stove",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Pick up the metal bowl and place it on the stove burner",
+        "sr": 0.5
+      },
+      {
+        "prompt": "Lift the bowl then place it on the stove",
+        "sr": 0.5
+      },
+      {
+        "prompt": "Lift the bowl from where it is and place it on the stove",
+        "sr": 0.5
+      },
+      {
+        "prompt": "Take the bowl and put it on the stove burner",
+        "sr": 0.5
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "2": {
+    "goal": "Put the wine bottle on the top of the drawer",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "Open the top layer of the drawer and put the bowl inside",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the top drawer then place the bowl inside",
+        "sr": 0.4
+      },
+      {
+        "prompt": "open the top drawer and put the metal bowl inside",
+        "sr": 0.4
+      },
+      {
+        "prompt": "open the top drawer and put the bowl inside",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Open the top drawer and carefully place the bowl inside it",
+        "sr": 0.3
+      },
+      {
+        "prompt": "First open the drawer, then place the bowl inside",
+        "sr": 0.3
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "4": {
+    "goal": "Put the bowl on the top of the drawer",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "5": {
+    "goal": "Push the plate to the front of the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Push the plate until it touches the front of the stove",
+        "sr": 0.8
+      },
+      {
+        "prompt": "push the white plate to the front edge of the stove",
+        "sr": 0.7
+      },
+      {
+        "prompt": "push the ceramic plate forward until it reaches the stove front",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Push the plate to the front of the stove",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Push the plate until it touches the front edge of the stove",
+        "sr": 0.7
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "6": {
+    "goal": "Put the cream cheese on the bowl",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "7": {
+    "goal": "Turn on the stove",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Turn the left stove knob clockwise",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Turn the front stove knob to ignite the burner",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Turn the stove knob on the left side clockwise to ignite the burner",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Turn the left stove knob clockwise until the burner glows red",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Turn on the left burner by rotating its knob clockwise",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "8": {
+    "goal": "Put the bowl on the plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Put the bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "carefully Put the bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "slowly and precisely Put the bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the object and Put the bowl on the plate",
+        "sr": 1.0
+      },
+      {
+        "prompt": "move to the target and Put the bowl on the plate",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "9": {
+    "goal": "Put the wine bottle on the rack",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pick up the upright black bottle next to the wooden rack and place it into the rack opening",
+        "sr": 0.1
+      },
+      {
+        "prompt": "pick up the upright black bottle next to the wooden rack, hold onto it, and then place it into the rack opening",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 2
+  }
+}

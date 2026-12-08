@@ -1,0 +1,29 @@
+{
+  "3": {
+    "goal": "Open the top layer of the drawer and put the bowl inside",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the top drawer then place the bowl inside",
+        "sr": 0.4
+      },
+      {
+        "prompt": "open the top drawer and put the metal bowl inside",
+        "sr": 0.4
+      },
+      {
+        "prompt": "open the top drawer and put the bowl inside",
+        "sr": 0.3
+      },
+      {
+        "prompt": "Open the top drawer and carefully place the bowl inside it",
+        "sr": 0.3
+      },
+      {
+        "prompt": "First open the drawer, then place the bowl inside",
+        "sr": 0.3
+      }
+    ],
+    "nonzero_prompt_count": 5
+  }
+}

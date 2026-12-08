@@ -1,0 +1,141 @@
+{
+  "0": {
+    "goal": "turn on the stove and put the moka pot on it",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "1": {
+    "goal": "put the black bowl in the bottom drawer of the cabinet and close it",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "open the bottom drawer and put the black bowl inside and close the drawer",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "2": {
+    "goal": "put the yellow and white mug in the microwave and close it",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "put both moka pots on the stove",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "put both the alphabet soup and the cream cheese box in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "first put the soup can into the basket, then put the cream cheese box into the basket",
+        "sr": 0.5
+      },
+      {
+        "prompt": "put the soup can and the cream cheese box in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "put the soup can into the basket and put the cream cheese box into the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "move the soup can and the cream cheese box into the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "place the soup can in the basket, then place the cream cheese box in the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "put the cream cheese box and the soup can into the basket",
+        "sr": 0.4
+      },
+      {
+        "prompt": "pick up the soup can and cream cheese box and put them in the basket",
+        "sr": 0.3
+      },
+      {
+        "prompt": "place both the soup can and the cream cheese box into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the soup can in the basket, then put the cream cheese box in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "grasp the soup can and place it in the basket, then grasp the cream cheese box and place it in the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the alphabet soup in the basket and put the cream cheese box in the basket",
+        "sr": 0.1
+      },
+      {
+        "prompt": "take the soup can to the basket and take the cream cheese box to the basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 12
+  },
+  "5": {
+    "goal": "put both the alphabet soup and the tomato sauce in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "6": {
+    "goal": "put both the cream cheese box and the butter in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "7": {
+    "goal": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "put the plain white mug onto the left plate",
+        "sr": 0.3
+      },
+      {
+        "prompt": "put the yellow and white mug on the right plate",
+        "sr": 0.2
+      },
+      {
+        "prompt": "first put the plain white mug on the left plate",
+        "sr": 0.2
+      },
+      {
+        "prompt": "put the white mug on the left plate",
+        "sr": 0.1
+      },
+      {
+        "prompt": "put the yellow striped mug onto the right plate",
+        "sr": 0.1
+      },
+      {
+        "prompt": "move the yellow and white mug to the right plate",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 6
+  },
+  "8": {
+    "goal": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "9": {
+    "goal": "pick up the book and place it in the back compartment of the caddy",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}

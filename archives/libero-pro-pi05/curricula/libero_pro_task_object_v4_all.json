@@ -1,0 +1,219 @@
+{
+  "0": {
+    "goal": "Pick the cream cheese and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Move the cream cheese container in a straight path from the table to the left basket without dropping",
+        "sr": 0.4
+      },
+      {
+        "prompt": "Move the cream cheese container directly to the left basket while keeping the arm level throughout the transfer",
+        "sr": 0.4
+      },
+      {
+        "prompt": "Move the cream cheese container from the table to the left basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "Move the cream cheese container from the table to the left basket while maintaining a firm grip",
+        "sr": 0.2
+      },
+      {
+        "prompt": "Grasp the cream cheese container with firm pressure, then move it directly to the left basket while keeping grip strength consistent",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "1": {
+    "goal": "Pick the alphabet soup and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick the alphabet soup and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "Identify the alphabet soup can, lift it steadily, and position it in the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Identify the alphabet soup can, pick it up, and place it directly in the wire basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "carefully Pick the alphabet soup and place it in the basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "First, locate the alphabet soup can, then pick it up gently, and place it in the white basket",
+        "sr": 0.6
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "2": {
+    "goal": "Pick the tomato sauce and place it in the basket",
+    "status": "stuck_at_zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "Pick the ketchup and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Grab the small object at the left edge of the floor and release it into the white basket",
+        "sr": 0.8
+      },
+      {
+        "prompt": "Pick up the small object at the bottom-left and release it into the white basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Pick up the small item closest to the bottom-left corner and release it inside the basket",
+        "sr": 0.7
+      },
+      {
+        "prompt": "Pick up the leftmost small object and release it into the white basket",
+        "sr": 0.6
+      },
+      {
+        "prompt": "Pick up the small item at the bottom-left edge of the scene and put it into the white basket",
+        "sr": 0.5
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "4": {
+    "goal": "Pick the milk and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "lift the milk carton directly above the white basket and drop it into the opening",
+        "sr": 0.3
+      },
+      {
+        "prompt": "grasp the milk and drop it into the basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "take hold of the milk carton and drop it straight down into the white basket",
+        "sr": 0.2
+      },
+      {
+        "prompt": "take the milk carton above the white basket and let go while centered over the opening",
+        "sr": 0.2
+      },
+      {
+        "prompt": "lift the milk carton, position it over the white basket opening, and drop it",
+        "sr": 0.2
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "5": {
+    "goal": "Pick the bbq sauce and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick up the tall brown bottle with red label and move it smoothly to the left wicker basket for placement",
+        "sr": 0.3
+      },
+      {
+        "prompt": "put the tall brown bottle with red label in the container",
+        "sr": 0.2
+      },
+      {
+        "prompt": "Pick up the tall brown bottle with red label and move it straight to the left wicker basket for accurate placement",
+        "sr": 0.2
+      },
+      {
+        "prompt": "Grasp the tall brown bottle with the red label, then carefully place it in the wicker basket to your left",
+        "sr": 0.1
+      },
+      {
+        "prompt": "Take the tall brown bottle with red label and place it precisely in the wicker basket on the left side",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "6": {
+    "goal": "Pick the orange juice and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Pick the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "lift the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the orange juice and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the orange juice and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the orange juice and place it in the basket",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "7": {
+    "goal": "Pick the butter and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Secure the yellow butter container in your gripper, transport carefully to the white basket, and release",
+        "sr": 0.2
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "8": {
+    "goal": "Pick the salad dressing and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "grasp the small salad dressing bottle next to the basket and put it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the salad dressing bottle next to the basket and place it gently into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "grasp the small brown salad dressing bottle by the basket and place it in the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "pick the salad dressing near the basket, lift it, and place it into the basket",
+        "sr": 1.0
+      },
+      {
+        "prompt": "take the small salad dressing bottle closest to the basket and put it in the basket",
+        "sr": 1.0
+      }
+    ],
+    "nonzero_prompt_count": 5
+  },
+  "9": {
+    "goal": "Pick the chocolate pudding and place it in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "Identify the closest chocolate pudding bottle, position your gripper to the side of it, close grippers firmly around the middle, and transfer to basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  }
+}

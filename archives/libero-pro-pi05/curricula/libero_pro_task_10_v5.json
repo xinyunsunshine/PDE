@@ -1,0 +1,72 @@
+{
+  "0": {
+    "goal": "put both the cream cheese and the tomato sauce in the basket",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "slowly and precisely put both the cream cheese and the tomato sauce in the basket",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "1": {
+    "goal": "put both the alphabet soup and the butter in the basket",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "2": {
+    "goal": "turn on the stove and put the pan on it",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "3": {
+    "goal": "put the bottle in the bottom drawer of the cabinet and close it",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "4": {
+    "goal": "put the yellow and white mug on the left plate and put the white mug on the right plate",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "5": {
+    "goal": "pick up the cup and place it in the back compartment of the caddy",
+    "status": "boosted",
+    "nonzero_prompts": [
+      {
+        "prompt": "pick up the cup, move it over the rear slot of the caddy, insert the cup straight down into the slot, and release after the cup is supported",
+        "sr": 0.1
+      }
+    ],
+    "nonzero_prompt_count": 1
+  },
+  "6": {
+    "goal": "put the red mug on the plate and put the chocolate pudding to the right of the plate",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "7": {
+    "goal": "put both the ketchup and the cream cheese box in the basket",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "8": {
+    "goal": "put the left moka pot on the stove",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  },
+  "9": {
+    "goal": "put the white mug in the microwave and close it",
+    "status": "zero",
+    "nonzero_prompts": [],
+    "nonzero_prompt_count": 0
+  }
+}
